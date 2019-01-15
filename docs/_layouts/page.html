@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <head>
+      {% include header.html %}
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+          {% include sidebar.html %}
+      </header>
+      <section>
+          {{ content }}
+      </section>
+      <footer>
+          {% include footer.html %}
+      </footer>
+    </div>
+    <script src="{{ site.baseurl }}/assets/js/scale.fix.js"></script>
+
+  </body>
+</html>
