@@ -6,4 +6,5 @@ collections:
     quizzes:
         output: true
         permalink: :collection/:name:output_ext
-videourl: "http://people.duke.edu/~jmp33/quantitative-neurobio/videos"
+videourl: "https://people.duke.edu/~jmp33/quantitative-neurobio/videos"
+dataurl: "https://people.duke.edu/~jmp33/quantitative-neurobio/data"
