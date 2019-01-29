@@ -2,7 +2,7 @@
 layout: default
 title: Quantitative Neurobiology
 desc: Course notes, assignments, and code
-post_title: "Week 1: Tabular data"
+post_title: "Week 2: Tabular data"
 author: John Pearson
 category: blog
 ---
