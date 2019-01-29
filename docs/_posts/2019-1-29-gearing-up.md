@@ -17,7 +17,7 @@ Each week, we'll do two sessions of in-class assignments, for which you'll be en
 ## Homework 
 **Homeworks are due by the start of class on Tuesday.**
 
-You can use whatever you'd like to do in-class assignments (command line, Spyder, Jupyter), but formal homework assignments should be turned in as Jupyter notebooks. Talk to the TAs if you don't know how to get Jupyter started. But this is covered in the [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/01.00-ipython-beyond-normal-python.html#Launching-the-Jupyter-Notebook). 
+You can use whatever you'd like to do in-class assignments (command line, Spyder, Jupyter), but formal homework assignments should be turned in as Jupyter notebooks. For in-class analysis, I highly recommend [JupyterLab](https://jupyterlab.readthedocs.io/en/stable/). Talk to the TAs if you don't know how to get Jupyter started. But this is covered in the [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/01.00-ipython-beyond-normal-python.html#Launching-the-Jupyter-Notebook). 
 
 You are allowed to work collaboratively on homework, but your write-ups must be done independently. Please also note everyone you worked with when turning in your assignments.
 
