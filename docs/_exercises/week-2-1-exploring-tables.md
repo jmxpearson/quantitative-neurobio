@@ -17,7 +17,7 @@ The data contain spike counts for several time periods during the trial,
 as well as the trial type (some trials were "cued" (i.e., forced choice))
 and which animals were involved.
 
-In this lesson, we'll focus on exploring the data using Matlab, including
+In this lesson, we'll focus on exploring the data using Python, including
 some tidying, summary statistics, and plotting.
 
 ## Loading table data
