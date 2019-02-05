@@ -93,7 +93,7 @@ Now that we know the analysis we want to perform on each data subset, we should 
 
 <div class="question" markdown="1">
 1. Write a function following the guidelines above that fits a logistic regression to a given data subset.
-    - Note that not all sessions produce a well-behaved fit, so Matlab may complain that some fits are ill-behaved or fail to return a result. This is expected.
+    - Note that not all sessions produce a well-behaved fit, so statsmodels may complain that some fits are ill-behaved or fail to return a result. This is expected.
     - Because not all sessions produce a well-behaved fit, the array of results may be missing values. Thus, in order to be able to identify what result belongs to what data subset, your function should return not only the value of each image category, but also the session and category to which the data belong. Remember that this information will be passed into the function as part of the original data set.
 1. Use `groupby` and `apply` along with your analysis function to calculate the value of each image category in each session.
 1. Remove any results with \\(\vert V_{\mathrm{image}} > 1000\vert \\) and produce a boxplot of the remaining image values broken out by category.
