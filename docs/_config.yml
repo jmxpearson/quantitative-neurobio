@@ -3,7 +3,7 @@ collections:
     exercises:
         output: true
         permalink: :collection/:name:output_ext
-    quizzes:
+    solutions:
         output: true
         permalink: :collection/:name:output_ext
 videourl: "https://people.duke.edu/~jmp33/quantitative-neurobio/videos"
