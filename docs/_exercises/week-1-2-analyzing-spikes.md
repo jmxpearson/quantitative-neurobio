@@ -9,7 +9,7 @@ author: John Pearson
 # Analyzing spike data
 Today, we'll get to analyzing spike data. In particular, we'll deal with estimating firing rates, which are typically the variables of interest. Once we have a good firing rate estimate, we often want to know how such rates are related to behavior, either evoked by it (as in sensory areas) or driving it (as in the motor system).
 
-We'll begin with where we left off [last class](/exercises/week-1-1-exploring-spikes.html).
+We'll begin with where we left off [last class]({{site.url}}/exercises/week-1-1-exploring-spikes.html).
 
 ## Estimating mean firing rates
 The simplest method for estimating a firing rate for a cell is to average its spiking responses across multiple trials.
