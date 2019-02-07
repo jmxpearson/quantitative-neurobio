@@ -9,7 +9,7 @@ author: John Pearson
 # Analyzing spike data
 Today, we'll get to analyzing spike data. In particular, we'll deal with estimating firing rates, which are typically the variables of interest. Once we have a good firing rate estimate, we often want to know how such rates are related to behavior, either evoked by it (as in sensory areas) or driving it (as in the motor system).
 
-We'll begin with where we left off [last class](/exercises/week-1-1-exploring-spikes.html).
+We'll begin with where we left off [last class]({{site.url}}/exercises/week-1-1-exploring-spikes.html).
 
 ## Estimating mean firing rates
 The simplest method for estimating a firing rate for a cell is to average its spiking responses across multiple trials.
@@ -78,4 +78,4 @@ As before, let's take our code for smoothing and refactor it into a function.
 1. Write a function that takes as inputs a count array of spikes and a vector representing a filter and returns single-trial firing rates in an array of the same shape as the input spikes.
 </div>
 
-<!-- ## [Solutions](https://github.com/jmxpearson/matlab-neurobio/blob/master/week2/) -->
+## [Solutions](https://github.com/jmxpearson/quantitative-neurobio/blob/master/week1/Week_1_2.ipynb)
