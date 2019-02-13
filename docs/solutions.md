@@ -7,7 +7,7 @@ permalink: solutions/
 <ol>
     <li><a href="{{ site.baseurl }}/solutions/week-1-1.html">Exploring point process data</a></li>
     <li><a href="{{ site.baseurl }}/solutions/week-1-2.html">Analyzing spike data</a></li>
-    <!--<li><a href="{{ site.baseurl }}/solutions/week-1-hw.html">Homework: refactoring</a></li>-->
+    <li><a href="{{ site.baseurl }}/solutions/week-1-hw.html">Homework: refactoring</a></li>
 </ol>
 <h2>Week 1</h2>
 <ol>
