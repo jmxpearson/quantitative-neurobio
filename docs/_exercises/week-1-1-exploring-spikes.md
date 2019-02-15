@@ -12,8 +12,8 @@ Data recorded from (extracellular) single unit electrophysiology are typically r
 ## Loading the data
 This week's data are available for download <a href="{{ site.dataurl }}/week1/fef_spikes.mat">here</a> (right click and "save as"). The data are recordings from three units in macaque frontal eye field (FEF) recorded by Tim Darlington in Lisberger Lab. The data are in Matlab's own `.mat` format and consist of three variables:
 
-- `spikes`: a cell array in which each cell contains an array of spike timestamps (trials x units)
-- `H` and `V`: horizontal and vertical eye positions (trials x time points)
+- `spikes`: a cell array in which each cell contains an array of spike timestamps (trials x units, measured in milliseconds)
+- `H` and `V`: horizontal and vertical eye positions (trials x time points, sampled at 1000 samples per second)
 
 <div class="question" markdown="1">
 1. Load the data. You will want to `import scipy.io` and use [`loadmat`](https://docs.scipy.org/doc/scipy-0.19.0/reference/generated/scipy.io.loadmat.html) to load the data. The result is a dictionary with each key a variable. 
@@ -84,4 +84,4 @@ For plots we make often, it can be useful to repackage code into a function.
 1. Create a function to produce this plot. The function should take all needed data as inputs and only handle the plotting and layout.
 </div>
 
-<!-- ## [Solutions](https://github.com/jmxpearson/matlab-neurobio/blob/master/week1/) -->
+## [Solutions](http://jmxpearson.com/quantitative-neurobio/solutions/week-1-1.html)

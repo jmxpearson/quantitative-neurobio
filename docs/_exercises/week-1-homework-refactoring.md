@@ -30,3 +30,6 @@ The goal of this assignment is to give you practice in building a small piece of
     - The "a" and "b" annotations with arrows.
     - Your plot to look *exactly* the same. In particular, the figure in the paper is smoother than I can figure out how to make mine by using their stated smoothing.
 </div>
+
+## [Solutions](http://jmxpearson.com/quantitative-neurobio/solutions/week-1-hw.html)
+
