@@ -55,7 +55,7 @@ In some cases, tabular data may be read in as text when it should be coded as nu
 
 1. Write code that converts the `cued` column to an appropriate type.
     1. How would you convert a single value in this column?
-    1. How would you apply this to every value in the column? 
+    1. How would you apply this to every value in the column?
 </div>
 
 ## Tidying data
@@ -90,4 +90,4 @@ For comparing data across categories, the typical visualization is a [boxplot](h
 1. Create a box plot of spike count versus epoch. What do you learn about these data? What could be problematic about comparing means of these distributions, as we did earlier?
 </div>
 
-## [Solutions](http://jmxpearson.com/quantitative-neurobio/solutions/week-2-1.html)
+## [Solutions]({{site.url}}/solutions/week-2-1.html)

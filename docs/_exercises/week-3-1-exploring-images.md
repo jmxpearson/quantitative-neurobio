@@ -70,4 +70,4 @@ Unfortunately, this method for finding the preferred orientation has a few probl
 Next class, we'll work to remedy some of these defects.
 
 <!-- ## [Solutions](https://github.com/jmxpearson/matlab-neurobio/blob/master/week3/) -->
-## [Solutions](http://jmxpearson.com/quantitative-neurobio/solutions/week3-1.html)
+## [Solutions]({{site.url}}/solutions/week3-1.html)

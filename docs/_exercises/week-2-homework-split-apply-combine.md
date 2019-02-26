@@ -28,7 +28,7 @@ The data are contained in <a href="{{ site.dataurl }}/week2/ppv_data.csv">this c
 - `sessdate`: date of the session in which these data were collected
 
 <div class="question" markdown="1">
-1. Load the data 
+1. Load the data
 1. Transform any columns into categorical, as needed.
 1. Tidy the data, as needed.
 </div>
@@ -99,4 +99,4 @@ Now that we know the analysis we want to perform on each data subset, we should 
 1. Remove any results with \\(\vert V_{\mathrm{image}} > 1000\vert \\) and produce a boxplot of the remaining image values broken out by category.
 </div>
 
-## [Solutions](http://jmxpearson.com/quantitative-neurobio/solutions/week2-hw.html)
+## [Solutions]({{site.url}}/solutions/week2-hw.html)
