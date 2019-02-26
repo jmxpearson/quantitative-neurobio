@@ -98,3 +98,5 @@ Now that we know the analysis we want to perform on each data subset, we should 
 1. Use `groupby` and `apply` along with your analysis function to calculate the value of each image category in each session.
 1. Remove any results with \\(\vert V_{\mathrm{image}} > 1000\vert \\) and produce a boxplot of the remaining image values broken out by category.
 </div>
+
+## [Solutions](http://jmxpearson.com/quantitative-neurobio/solutions/week2-hw.html)
