@@ -16,7 +16,7 @@ These are all useful and applicable to even simple cases of running small data a
 
 All beginning programming students are either taught or stumble upon two methods of debugging:
 
-1. Pepper your code with print statements like `disp('got to line 17')` also known as "debugging by `printf`."
+1. Pepper your code with print statements like `print('got to line 17')` also known as "debugging by `print`."
 
 1. Aimlessly changing things until the code sort of works. Call it "debugging by guesswork" or less charitably, "debugging by random walk."
 
