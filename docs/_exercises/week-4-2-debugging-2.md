@@ -34,4 +34,4 @@ Then, given observed spike counts generated from Poisson distributions based on 
 </div>
 
 
-## [Solutions](https://github.com/jmxpearson/matlab-neurobio/blob/master/week4/fixed)
+<!-- ## [Solutions]({{site.baseurl}}/solutions/week4-2.html) -->
