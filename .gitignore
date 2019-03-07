@@ -1,5 +1,10 @@
+data
 docs/_site
 docs/.sass-cache
 docs/Gemfile*
 *.m~
 *.swp
+homework
+.DS_Store
+.stignore
+.ipynb_checkpoints
