@@ -13,9 +13,15 @@ permalink: solutions/
 <ol>
     <li><a href="{{ site.baseurl }}/solutions/week-2-1.html">Exploring table data</a></li>
     <li><a href="{{ site.baseurl }}/solutions/week2-2.html">Analyzing table data</a></li>
+    <li><a href="{{ site.baseurl }}/solutions/week2-hw.html">Homework: split-apply-combine</a></li>
 </ol>
 <h2>Week 3</h2>
 <ol>
     <li><a href="{{ site.baseurl }}/solutions/week3-1.html">Exploring Image Data</a></li>
     <li><a href="{{ site.baseurl }}/solutions/week3-2.html">Analyzing Image Data</a></li>
+</ol>
+<h2>Week 4</h2>
+<ol>
+    <li><a href="{{ site.baseurl }}/solutions/week4-1.html">Debugging I</a></li>
+    <!-- <li><a href="{{ site.baseurl }}/solutions/week3-2.html">Analyzing Image Data</a></li> -->
 </ol>

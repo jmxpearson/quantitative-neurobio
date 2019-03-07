@@ -18,7 +18,7 @@ In Pandas, taking a subset of rows or columns (called "slicing" in the case of o
 
 Pandas opted for the first option. That is, a `DataFrame` is like a `dict` of `Series` objects. And while this makes grabbing subsets of columns really easy, it makes selecting rows or "squares" from the table harder. For that, Pandas offers [`loc`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.loc.html) and [`iloc`](https://pandas.pydata.org/pandas-docs/version/0.17.0/generated/pandas.DataFrame.iloc.html). Roughly speaking, these correspond to indexing by row/column label and indexing by row or column number.
 
-In addition, we can filter by using conditions (via [`query`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.query.html)) or boolean indexes. All in all [it's pretty complicated](https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#different-choices-for-indexing), which is why Pandas has something of a reputation for complexity. 
+In addition, we can filter by using conditions (via [`query`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.query.html)) or boolean indexes. All in all [it's pretty complicated](https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#different-choices-for-indexing), which is why Pandas has something of a reputation for complexity.
 
 But for our first analysis, let's limit our attention to the following:
 
@@ -77,4 +77,4 @@ In these cases, it helps to write functions that perform a basic analysis so tha
     In a larger analysis, we might use this second variable to determine whether or not to use the returned values from the model.
 </div>
 
-## [Solutions](http://jmxpearson.com/quantitative-neurobio/solutions/week2-2.html)
+## [Solutions]({{site.baseurl}}/solutions/week2-2.html)

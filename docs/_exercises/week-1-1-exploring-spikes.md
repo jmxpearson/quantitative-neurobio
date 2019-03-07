@@ -16,7 +16,7 @@ This week's data are available for download <a href="{{ site.dataurl }}/week1/fe
 - `H` and `V`: horizontal and vertical eye positions (trials x time points, sampled at 1000 samples per second)
 
 <div class="question" markdown="1">
-1. Load the data. You will want to `import scipy.io` and use [`loadmat`](https://docs.scipy.org/doc/scipy-0.19.0/reference/generated/scipy.io.loadmat.html) to load the data. The result is a dictionary with each key a variable. 
+1. Load the data. You will want to `import scipy.io` and use [`loadmat`](https://docs.scipy.org/doc/scipy-0.19.0/reference/generated/scipy.io.loadmat.html) to load the data. The result is a dictionary with each key a variable.
 1. Write code that extracts the number of units, trials, and timepoints from the data.
 </div>
 
@@ -84,4 +84,4 @@ For plots we make often, it can be useful to repackage code into a function.
 1. Create a function to produce this plot. The function should take all needed data as inputs and only handle the plotting and layout.
 </div>
 
-## [Solutions](http://jmxpearson.com/quantitative-neurobio/solutions/week-1-1.html)
+## [Solutions]({{site.baseurl}}/solutions/week-1-1.html)

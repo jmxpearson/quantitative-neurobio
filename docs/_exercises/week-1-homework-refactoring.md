@@ -14,7 +14,7 @@ The goal of this assignment is to give you practice in building a small piece of
 
 ## Firing rates
 <div class="question" markdown="1">
-1. Load the data. I suggest [`pandas.read_csv`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html). If the result is `data`, you can call `data.values()` to get a NumPy array. We'll learn more about working with Pandas `DataFrame`s next week. 
+1. Load the data. I suggest [`pandas.read_csv`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html). If the result is `data`, you can call `data.values()` to get a NumPy array. We'll learn more about working with Pandas `DataFrame`s next week.
 2. Each row includes a spike count for a given time bin in a given trial. Other columns indicate dot coherence, the unit being recorded, whether the choice was correct, and whether the target appeared in the response field (RF) of the neuron.
 3. Reproduce the left half of Figure 9A in the paper (the plot from 0 to 1000ms). I expect:
     - Axis labels and titles
@@ -31,5 +31,4 @@ The goal of this assignment is to give you practice in building a small piece of
     - Your plot to look *exactly* the same. In particular, the figure in the paper is smoother than I can figure out how to make mine by using their stated smoothing.
 </div>
 
-## [Solutions](http://jmxpearson.com/quantitative-neurobio/solutions/week-1-hw.html)
-
+## [Solutions]({{site.baseurl}}/solutions/week-1-hw.html)
