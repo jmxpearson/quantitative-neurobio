@@ -3,7 +3,7 @@ layout: page
 title: Exercises
 permalink: exercises/
 ---
-{% assign sorted_ex = site.exercises | sort: 'week' | group_by:'week' %}
+{% assign sorted_ex = site.exercises | where_exp:"item", "item.week != nil" | sort: 'week' | group_by:'week' %}
 {% for week in sorted_ex %}
 <h2>Week {{ week.name }}</h2>
 <ol>
