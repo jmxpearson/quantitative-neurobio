@@ -8,3 +8,4 @@ homework
 .DS_Store
 .stignore
 .ipynb_checkpoints
+*.m
