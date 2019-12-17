@@ -8,6 +8,11 @@ category: blog
 ---
 Before we get going on our first week of class, let's set some expectations:
 
+## Before class starts:
+Please go ahead and install Python. I recommend [Anaconda](https://www.anaconda.com/distribution/), which is big but has everything you need. (N.B.: I _do not_ recommend that you use it to download R, if you're an R user.) Some people also like [Spyder](https://www.spyder-ide.org/), though I don't use it and will be less help there.  
+
+You can use whatever you'd like to do in-class assignments (command line, Spyder, Jupyter), but formal homework assignments should be turned in as Jupyter notebooks. For in-class analysis, I highly recommend [JupyterLab](https://jupyterlab.readthedocs.io/en/stable/). Talk to the TAs if you don't know how to get Jupyter started. But this is covered in the [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/01.00-ipython-beyond-normal-python.html#Launching-the-Jupyter-Notebook).
+
 ## Phase I: Beginning Python
 For the first several weeks of class, I'll be offering a crash course in basic Python covering [A Whirlwind Tour of Python](https://jakevdp.github.io/WhirlwindTourOfPython/), transitioning to the [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/01.00-ipython-beyond-normal-python.html#Launching-the-Jupyter-Notebook). This will be basic and focused on students who have limited programming background. **This is purely optional.** Those of you who are already comfortable with programming do not need to attend, though you will be responsible for the material. I will also be working with the TAs to set up additional help during this period for those who would like it.
 
@@ -22,7 +27,7 @@ Each week, we'll do two sessions of in-class assignments, for which you'll be en
 ## Homework 
 **Homeworks are due by the start of class on Tuesday.**
 
-You can use whatever you'd like to do in-class assignments (command line, Spyder, Jupyter), but formal homework assignments should be turned in as Jupyter notebooks. For in-class analysis, I highly recommend [JupyterLab](https://jupyterlab.readthedocs.io/en/stable/). Talk to the TAs if you don't know how to get Jupyter started. But this is covered in the [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/01.00-ipython-beyond-normal-python.html#Launching-the-Jupyter-Notebook). 
+ 
 
 You are allowed to work collaboratively on homework, but your write-ups must be done independently. Please also note everyone you worked with when turning in your assignments.
 
