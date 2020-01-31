@@ -62,7 +62,7 @@ There are plenty of cases where we'd like to get spike counts over larger bins.
 </div>
 
 ## Visualizing point process data
-The most common plot in single unit electrophysiology is the peri-stimulus or peri-event time histogram (PSTH/PETH), which displays firing activity time-locked to some event of experimental importance. Most commonly, PSTHs are constructed as raster plots, in which each row represents one trial, time increases along the horizontal axis, and events are indicated by dots or tick marks.
+The most common plot in single unit electrophysiology is the peri-stimulus or peri-event time histogram (PSTH/PETH), which displays firing activity time-locked to some event of experimental importance. Another common format for displaying these data is the raster plot, in which each row represents one trial, time increases along the horizontal axis, and events are indicated by dots or tick marks.
 
 With our array of spike counts in time, we have all we need to construct the simplest version of this plot. If we think of the first two dimensions of the count array (time and trial) as dimensions of an image, we can plot one image per unit by taking a slice of the count array and using plotting the result as pixels.
 
@@ -84,4 +84,4 @@ For plots we make often, it can be useful to repackage code into a function.
 1. Create a function to produce this plot. The function should take all needed data as inputs and only handle the plotting and layout.
 </div>
 
-## [Solutions]({{site.baseurl}}/solutions/week-1-1.html)
+<!-- ## [Solutions]({{site.baseurl}}/solutions/week-1-1.html) -->
