@@ -1,4 +1,4 @@
-<!-- --- -->
+---
 layout: page
 title: Exploring table data
 desc: Course notes, assignments, and code
