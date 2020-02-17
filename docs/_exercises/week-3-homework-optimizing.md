@@ -29,7 +29,7 @@ In class, we remarked that much better methods were available for detecting whet
 1. Implement a new function that determines whether a pixel is tuned and if so, returns its preferred direction.
     - Perform the [ANOVA](https://www.statsmodels.org/stable/anova.html) and get the p-value. You should use a false positive rate for the test of \\(\alpha = 0.05\\).
     - You might want to choose a [sentinel value](https://en.wikipedia.org/wiki/Sentinel_value) for your function to return in cases where the pixel is not tuned.
-1. Use this function to create a tuning image just as we did in class. 
+1. Use this function to create a tuning image just as we did in class.
 </div>
 
 ## Optimization: loop order
@@ -60,4 +60,4 @@ In cases where the bottleneck in our code is one of NumPy's own functions, and w
 1. How big a speedup did you get? (Make sure not to time the setup steps.) We would naively expect the computation time to be 4x smaller. Why might your answer differ from this?
 </div>
 
-## [Solutions]({{site.baseurl}}/solutions/week-3-hw.html)
+<!-- ## [Solutions]({{site.baseurl}}/solutions/week-3-hw.html) -->
