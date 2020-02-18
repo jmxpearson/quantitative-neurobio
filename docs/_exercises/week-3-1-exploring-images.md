@@ -24,7 +24,7 @@ The variables in the data file are:
     - `nTrials`: Number of trials in the data.
     - `stimOffFrames`: Number of frames during which no stimulus was presented.
     - `stimOnFrames`: Number of frames during which each stimulus was presented.
-    - `tGratingDirection`: Direction of drift of the moving grating on each trial.
+    - `tGratingDirectionDeg`: Direction of drift of the moving grating on each trial.
 
 Each trial (and thus the dataset) *began* with the stimulus off and then switched it on.
 
