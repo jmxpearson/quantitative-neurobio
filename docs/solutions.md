@@ -16,4 +16,5 @@ permalink: solutions/
 <h2>Week 3</h2>
 <ol>
     <li><a href="{{ site.baseurl }}/solutions/week3-1.html">Exploring Image Data</a></li>
+    <li><a href="{{ site.baseurl }}/solutions/week3-2.html">Analyzing Image Data</a></li>
 </ol>
