@@ -31,4 +31,4 @@ The goal of this assignment is to give you practice in building a small piece of
     - Your plot to look *exactly* the same. In particular, the figure in the paper is smoother than I can figure out how to make mine by using their stated smoothing.
 </div>
 
-<!-- ## [Solutions]({{site.baseurl}}/solutions/week-1-hw.html) -->
+## [Solutions]({{site.baseurl}}/solutions/week-1-hw.html)
