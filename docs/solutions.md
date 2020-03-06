@@ -25,3 +25,8 @@ permalink: solutions/
     <li><a href="{{ site.baseurl }}/solutions/week4-1.html">Debugging I</a></li>
     <li><a href="{{ site.baseurl }}/solutions/week4-2.html">Debugging II</a></li>
 </ol>
+<h2>Week 5</h2>
+<ol>
+    <li><a href="{{ site.baseurl }}/solutions/week-5-1.html">Fitting basic models</a></li>
+    <li><a href="{{ site.baseurl }}/solutions/week5-2.html">Fitting simulated models</a></li>
+</ol>
