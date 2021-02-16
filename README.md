@@ -32,7 +32,7 @@ So here's the breakdown:
 ## How to post solutions
 1. Start from the appropriate solutions Jupyter notebook. This will be in one of the `weekX` top-level folders.
 1. With the notebook running, go to **File > Export Notebook As... > Export Notebook to HTML**. For in-class assignments, file names are formatted `week-<week>-<session>.html`. For homeworks, it's `week-<week>-hw.html`.
-1. Save this html file to the `_solutions` folder.
+1. Save this html file to the `docs/_solutions` folder.
 1. **Important**: In order for Jekyll to handle the file appropriately, _it must have a header_. So you need to open the HTML file in an editor and add two lines at the top like this:
    ```
    ---
