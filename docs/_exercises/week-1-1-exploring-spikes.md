@@ -84,4 +84,4 @@ For plots we make often, it can be useful to repackage code into a function.
 1. Create a function to produce this plot. The function should take all needed data as inputs and only handle the plotting and layout.
 </div>
 
-<!-- ## [Solutions]({{site.baseurl}}/solutions/week-1-1.html) -->
+!-- ## [Solutions]({{site.baseurl}}/solutions/week-1-1.html) --
