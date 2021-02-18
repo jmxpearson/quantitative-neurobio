@@ -3,10 +3,6 @@ layout: page
 title: Solutions
 permalink: solutions/
 ---
-layout: page
-title: Solutions
-permalink: solutions/
----
 {% assign sorted_ex = site.solutions | where_exp:"item", "item.week != nil" | sort: 'week' | group_by:'week' %}
 {% for week in sorted_ex %}
 <h2>Week {{ week.name }}</h2>
