@@ -8,5 +8,3 @@ permalink: solutions/
     <li><a href="{{ site.baseurl }}/_solutions/week-1-1.html">Exploring point process data</a></li>
     <li><a href="{{ site.baseurl }}/_solutions/week-1-2.html">Analyzing spike data</a></li>
 </ol>>
-
-
