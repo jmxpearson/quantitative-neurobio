@@ -16,12 +16,12 @@ permalink: solutions/
     <li><a href="{{ site.baseurl }}/_solutions/week-2-1.html">Exploring table data</a></li>
     <li><a href="{{ site.baseurl }}/_solutions/week-2-2.html">Analyzing table data</a></li>
     <li><a href="{{ site.baseurl }}/_solutions/week-2-hw.html">Homework: split-apply-combine</a></li>
-<ol>
+</ol>
 
 <h2>Week 3</h2>
 <ol>
     <li><a href="{{ site.baseurl }}/_solutions/week-3-1.html">Exploring image data</a></li>
-<ol>
+</ol>
     <!-- <li><a href="{{ site.baseurl }}/_solutions/week-3-2.html">Analyzing image data</a></li> -->
     <!-- <li><a href="{{ site.baseurl }}/_solutions/week-3-hw.html">Homework: optimization</a></li> -->
 
@@ -31,10 +31,10 @@ permalink: solutions/
     <li><a href="{{ site.baseurl }}/_solutions/week-4-1.html">Debugging I</a></li>
     <li><a href="{{ site.baseurl }}/_solutions/week-4-2.html">Debugging II</a></li>
     <li><a href="{{ site.baseurl }}/_solutions/week-4-hw.html">Homework: dynamic decisions</a></li>
-<ol> -->
+</ol> -->
 
 <!-- <h2>Week 5</h2>
 <ol>
     <li><a href="{{ site.baseurl }}/_solutions/week-5-1.html">Fitting basic models</a></li>
     <li><a href="{{ site.baseurl }}/_solutions/week-5-2.html">Fitting simulated models</a></li>
-<ol> -->
+</ol> -->
