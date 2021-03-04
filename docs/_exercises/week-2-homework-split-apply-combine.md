@@ -99,4 +99,4 @@ Now that we know the analysis we want to perform on each data subset, we should 
 1. Remove any results with \\(\vert V_{\mathrm{image}} > 1000\vert \\) and produce a boxplot of the remaining image values broken out by category.
 </div>
 
-## [Solutions]({{site.baseurl}}/solutions/week2-hw.html)
+[Solutions]({{site.baseurl}}/solutions/week2-hw.html)
