@@ -57,7 +57,7 @@ In cases where the bottleneck in our code is one of NumPy's own functions, and w
 <div class="question" markdown="1">
 1. Parallelize your pixel tuning calculation. To do this, you will first need to open a terminal in Jupyter lab and type `ipcluster start`. The terminal will spit back some lines about `Starting ipcluster`, and then you're good to open your notebook. For a sample demonstration to make sure this is working, see the notebook `ipyparallel-test.ipynb` in `data/week3`.
 
-2. How big a speedup did you get? (Make sure not to time the setup steps.) We would naively expect the computation time to be 4x smaller. Why might your answer differ from this?
+2. How big a speedup did you get? (Make sure not to time the setup steps.) We would naively expect the computation time to be, e.g., 4x smaller with four workers. Why might your answer differ from this?
 </div>
 
 <!-- ## [Solutions]({{site.baseurl}}/solutions/week-3-hw.html) -->
