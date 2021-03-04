@@ -52,12 +52,12 @@ Clearly, the pixel-by-pixel calculation of tuning is the most time-intensive ste
 </div>
 
 ## Optimization: parallelism
-In cases where the bottleneck in our code is one of NumPy's own functions, and we're *not* free to change our approach to the problem (e.g., the algorithm or approximation we're using), we can still gain some traction by using parallel computing. The simplest method for doing this is `ipyparallel`, which executes code in parallel processes on your laptop (or on a cluster you're connected to). In our case, because the calculation at each pixel is independent of every other, the problem is [embarrassingly parallel](https://en.wikipedia.org/wiki/Embarrassingly_parallel) and this is a simple matter of calling [`map_sync`](https://ipyparallel.readthedocs.io/en/latest/direct.html#quick-and-easy-parallelism).
+In cases where the bottleneck in our code is one of NumPy's own functions, and we're *not* free to change our approach to the problem (e.g., the algorithm or approximation we're using), we can still gain some traction by using parallel computing. The simplest method for doing this is [`ipyparallel`](https://ipyparallel.readthedocs.io/en/latest/direct.html), which executes code in parallel processes on your laptop (or on a cluster you're connected to). In our case, because the calculation at each pixel is independent of every other, the problem is [embarrassingly parallel](https://en.wikipedia.org/wiki/Embarrassingly_parallel) and this is a simple matter of calling [`map_sync`](https://ipyparallel.readthedocs.io/en/latest/direct.html#quick-and-easy-parallelism).
 
 <div class="question" markdown="1">
-1. Parallelize your pixel tuning calculation. Try using 4 workers if your computer has enough processors.
+1. Parallelize your pixel tuning calculation. To do this, you will first need to open a terminal in Jupyter lab and type `ipcluster start`. The terminal will spit back some lines about `Starting ipcluster`, and then you're good to open your notebook. For a sample demonstration to make sure this is working, see the notebook `ipyparallel-test.ipynb` in `data/week3`.
 
-1. How big a speedup did you get? (Make sure not to time the setup steps.) We would naively expect the computation time to be 4x smaller. Why might your answer differ from this?
+2. How big a speedup did you get? (Make sure not to time the setup steps.) We would naively expect the computation time to be 4x smaller. Why might your answer differ from this?
 </div>
 
 <!-- ## [Solutions]({{site.baseurl}}/solutions/week-3-hw.html) -->
