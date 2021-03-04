@@ -41,7 +41,7 @@ permalink: solutions/
     <li><a href="{{ site.baseurl }}/_solutions/week-4-1.html">Debugging I</a></li>
     <li><a href="{{ site.baseurl }}/_solutions/week-4-2.html">Debugging II</a></li>
     <li><a href="{{ site.baseurl }}/_solutions/week-4-hw.html">Homework: dynamic decisions</a></li>
-</ol> -->
+</ol>
 
 <h2>Week 5</h2>
 <ol>
