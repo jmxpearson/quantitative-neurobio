@@ -4,7 +4,18 @@ title: Solutions
 permalink: solutions/
 ---
 
-<h2>Week 1</h2>
+{% assign sorted_ex = site.solutions | where_exp:"item", "item.week != nil" | sort: 'week' | group_by:'week' %}
+{% for week in sorted_ex %}
+<h2>Week {{ week.name }}</h2>
+<ol>
+    {% assign sorted_week = week.items | sort: 'part' %}
+    {% for ex in sorted_week %}
+        <li><a href="{{ site.baseurl }}{{ ex.url }}">{{ ex.title }}</a></li>
+    {% endfor %}
+</ol>
+{% endfor %}
+
+<!-- <h2>Week 1</h2>
 <ol>
     <li><a href="{{ site.baseurl }}/_solutions/week-1-1.html">Exploring point process data</a></li>
     <li><a href="{{ site.baseurl }}/_solutions/week-1-2.html">Analyzing point process data</a></li>
@@ -21,19 +32,18 @@ permalink: solutions/
 <h2>Week 3</h2>
 <ol>
     <li><a href="{{ site.baseurl }}/_solutions/week-3-1.html">Exploring image data</a></li>
-    <!-- <li><a href="{{ site.baseurl }}/_solutions/week-3-2.html">Analyzing image data</a></li> -->
-    <!-- <li><a href="{{ site.baseurl }}/_solutions/week-3-hw.html">Homework: optimization</a></li> -->
+    <li><a href="{{ site.baseurl }}/_solutions/week-3-2.html">Analyzing image data</a></li>
+    <li><a href="{{ site.baseurl }}/_solutions/week-3-hw.html">Homework: optimization</a></li>
 </ol>
 
-
-<!-- <h2>Week 4</h2>
+<h2>Week 4</h2>
 <ol>
     <li><a href="{{ site.baseurl }}/_solutions/week-4-1.html">Debugging I</a></li>
     <li><a href="{{ site.baseurl }}/_solutions/week-4-2.html">Debugging II</a></li>
     <li><a href="{{ site.baseurl }}/_solutions/week-4-hw.html">Homework: dynamic decisions</a></li>
 </ol> -->
 
-<!-- <h2>Week 5</h2>
+<h2>Week 5</h2>
 <ol>
     <li><a href="{{ site.baseurl }}/_solutions/week-5-1.html">Fitting basic models</a></li>
     <li><a href="{{ site.baseurl }}/_solutions/week-5-2.html">Fitting simulated models</a></li>
