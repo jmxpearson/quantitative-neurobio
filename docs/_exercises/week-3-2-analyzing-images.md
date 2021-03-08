@@ -45,4 +45,4 @@ It's clear from both biology and the data at hand that not every pixel is even r
 1. Re-plot the data. Make sure your colors reflect that some pixels have no apparent tuning.
 </div>
 
-<!-- ## [Solutions]({{site.baseurl}}/solutions/week3-2.html) -->
+[Solutions]({{site.baseurl}}/solutions/week-3-2.html)
