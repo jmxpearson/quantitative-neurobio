@@ -34,4 +34,4 @@ Then, given observed spike counts generated from Poisson distributions based on 
 </div>
 
 
-[Solutions]({{site.baseurl}}/solutions/week-4-2.html)
+## [Solutions]({{site.baseurl}}/solutions/week-4-2.html)
