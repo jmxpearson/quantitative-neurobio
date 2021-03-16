@@ -22,7 +22,7 @@ permalink: solutions/
 <ol>
     <li><a href="{{ site.baseurl }}/solutions/week-3-1.html">Exploring image data</a></li>
     <li><a href="{{ site.baseurl }}/solutions/week-3-2.html">Analyzing image data</a></li>
-    <!-- <li><a href="{{ site.baseurl }}/solutions/week-3-hw.html">Homework: optimization</a></li> -->
+    <li><a href="{{ site.baseurl }}/solutions/week-3-hw.html">Homework: optimization</a></li>
 </ol>
 
 <h2>Week 4</h2>
