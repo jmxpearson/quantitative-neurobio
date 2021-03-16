@@ -33,4 +33,4 @@ So **before our first class**:
 
 and **before our second class**:
 
-Read [this](https://www.mathworks.com/tagteam/52430_91611v00_Upd_ProgPatterns.pdf), [this](http://www.yoda.arachsys.com/csharp/debugging.html), and  [this](https://www.cs.uky.edu/~keen/115/reading/debugging.html) for debugging strategies and tips.
+Read [this](https://blogs.mathworks.com/loren/2007/12/07/useful-debugging-commands-and-tips/) and  [this](https://www.cs.uky.edu/~keen/115/reading/debugging.html) for debugging strategies and tips.
