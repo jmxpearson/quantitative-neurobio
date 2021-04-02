@@ -32,7 +32,6 @@ permalink: solutions/
     <li><a href="{{ site.baseurl }}/solutions/week-4-hw.html">Homework: dynamic decisions</a></li>
 </ol>
 
---
 <h2>Week 5</h2>
 <ol>
     <li><a href="{{ site.baseurl }}/solutions/week-5-1.html">Fitting basic models</a></li>
