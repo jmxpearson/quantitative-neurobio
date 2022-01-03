@@ -39,4 +39,4 @@ So here's the breakdown:
    ---
    ```
     Once you save that, everything should work just fine.
-1. Finally, go into the corresponding markdown file in the `_exercises` folder and uncomment the link to the solution at the very bottom. As long as you've named everything correctly, this link should work.
+1. Finally, go into the corresponding markdown file in the `_exercises` folder and uncomment the link to the solution at the very bottom. Now go to `solutions.md` and uncomment the relevant link there. As long as you've named everything correctly, this link should work.
