@@ -10,14 +10,19 @@ author: John Pearson
 Data recorded from (extracellular) single unit electrophysiology are typically recorded as time series of voltages, but one is typically only interested in the times at which action potentials occur. Thus, after spike detection and sorting, the resulting data are a list of timestamps for each putative neuron, which we'll refer to as a unit. Data that come in the form of event timestamps are known as point process data, and this week, we'll work on reproducing some standard methods for exploring and analyzing them.
 
 ## Loading the data
-This week's data are available for download <a href="{{ site.dataurl }}/week1/fef_spikes.mat">here</a> (right click and "save as"). The data are recordings from three units in macaque frontal eye field (FEF) recorded by Tim Darlington in Lisberger Lab. The data are in Matlab's own `.mat` format and consist of three variables:
+This week's data are recordings from three units in macaque frontal eye field (FEF) recorded by Tim Darlington in Lisberger Lab. The data are in Matlab's own `.mat` format and consist of three variables:
 
 - `spikes`: a cell array in which each cell contains an array of spike timestamps (trials x units, measured in milliseconds)
 - `H` and `V`: horizontal and vertical eye positions (trials x time points, sampled at 1000 samples per second)
 
 <div class="question" markdown="1">
-1. Load the data. You will want to `import scipy.io` and use [`loadmat`](https://docs.scipy.org/doc/scipy-0.19.0/reference/generated/scipy.io.loadmat.html) to load the data. The result is a dictionary with each key a variable.
-1. Write code that extracts the number of units, trials, and timepoints from the data.
+1. Download the data from Google Drive. In Colab, you can do this by running 
+```bash
+!gdown --id <file id>
+``` 
+where `<file id>` is the file's Google Drive identifier. You should have received this in an email.
+3. Load the data. You will want to `import scipy.io` and use [`loadmat`](https://docs.scipy.org/doc/scipy-0.19.0/reference/generated/scipy.io.loadmat.html) to load the data. The result is a dictionary with each key a variable.
+4. Write code that extracts the number of units, trials, and timepoints from the data.
 </div>
 
 ## Converting from events to time series
