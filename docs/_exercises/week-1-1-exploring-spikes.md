@@ -16,7 +16,7 @@ This week's data are recordings from three units in macaque frontal eye field (F
 - `H` and `V`: horizontal and vertical eye positions (trials x time points, sampled at 1000 samples per second)
 
 <div class="question" markdown="1">
-1. Download the data from Google Drive. In Colab, you can do this by running 
+1. Either download the data from <a href="{{ site.dataurl }}/week1/fef_spikes.mat">here</a> (right click and "Save As") for use locally or download from Google Drive. In Colab, you can do this by running 
 ```bash
 !gdown --id <file id>
 ``` 
