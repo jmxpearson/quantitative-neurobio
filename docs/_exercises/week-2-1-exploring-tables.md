@@ -20,10 +20,10 @@ Fortunately, the authors posted their data to an [online repository](https://dat
 %%bash
 curl --output tmp.zip -L -X GET "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.z612jm6c0/download" -H "accept: application/zip"
 unzip tmp.zip
-unzip restless_final_data.zip
+unzip cleaned_up_restless_final_data.zip
 rm tmp.zip
-rm restless_final_data.zip
-mv restless\ final\ data data
+rm cleaned_up_restless_final_data.zip
+mv cleaned\ up\ restless\ final\ data data
 ```
 
 The files are in the folder `restless final data`, with one subfolder for each session. Animals 1&ndash;16 are male, 17&ndash;32 female. Our goal for today will be to aggregate all this data into a single tidy data frame that we can use to perform some exploratory plotting.
