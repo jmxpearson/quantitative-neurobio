@@ -79,7 +79,7 @@ Now that we can load and add needed information to each data chunk, we have to t
 This bit can be a little tricky, so we'll break it down in pieces:
 
 <div class="question" markdown="1">
-1. Write a loop that simply prints the information given by `os.walk` as we go through the data directory. Which of these pieces do you need.
+1. Write a loop that simply prints the information given by `os.walk` as we go through the data directory. Which of these pieces do you need?
 
 1. We don't need to process all the directories returned by this process. Write code to prevent us from doing so.
 
