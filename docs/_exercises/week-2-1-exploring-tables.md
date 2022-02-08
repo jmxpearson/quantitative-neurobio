@@ -134,4 +134,4 @@ The above approach &mdash; adding a bunch of variables to our data frame rather 
 1. Make the same plot, showing cumulative rewards for all individuals.
 </div>
 
-## [Solutions]({{site.baseurl}}/solutions/week-2-1.html)
+[Solutions]({{site.baseurl}}/solutions/week-2-1.html)
