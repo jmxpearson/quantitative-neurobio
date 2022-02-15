@@ -19,8 +19,8 @@ permalink: solutions/
 
 <h2>Week 3</h2>
 <ol>
-    <!-- <li><a href="{{ site.baseurl }}/solutions/week-3-1.html">Exploring image data</a></li>
-    <li><a href="{{ site.baseurl }}/solutions/week-3-2.html">Analyzing image data</a></li>
+     <li><a href="{{ site.baseurl }}/solutions/week-3-1.html">Exploring image data</a></li>
+    <!--<li><a href="{{ site.baseurl }}/solutions/week-3-2.html">Analyzing image data</a></li>
     <li><a href="{{ site.baseurl }}/solutions/week-3-hw.html">Homework: optimization</a></li> -->
 </ol>
 
