@@ -42,7 +42,7 @@ In addition to a sequence of images, we can also think of these data as a collec
 </div>
 
 ## Converting from arrays to movies
-For spatiotemporal data, one of the best ways to gain qualitative insight is by using your eye as a pattern detector. For a sequence of images, Python, like many languages, will allow us to play them as a movie. There's a simple example [here](https://matplotlib.org/gallery/animation/dynamic_image.html) and more complex tutorials [here](https://jakevdp.github.io/blog/2012/08/18/matplotlib-animation-tutorial/) and [here](https://towardsdatascience.com/how-to-create-animated-graphs-in-python-bb619cc2dec1). I cannot overemphasize the power of creating animations and movies of your data.
+For spatiotemporal data, one of the best ways to gain qualitative insight is by using your eye as a pattern detector. For a sequence of images, Python, like many languages, will allow us to play them as a movie. There's a simple example [here](https://matplotlib.org/stable/gallery/animation/dynamic_image.html) and more complex tutorials [here](https://jakevdp.github.io/blog/2012/08/18/matplotlib-animation-tutorial/) and [here](https://towardsdatascience.com/how-to-create-animated-graphs-in-python-bb619cc2dec1). I cannot overemphasize the power of creating animations and movies of your data.
 
 <div class="question" markdown="1">
 1. Using the examples above, make a movie of the data.

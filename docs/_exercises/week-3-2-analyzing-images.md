@@ -17,7 +17,7 @@ Before we start, let's clean up our code:
 1. Write code that finds the preferred orientation for each pixel in the image.
 1. Display the result as a color-mapped image:
     - To get a colormap with `n` values, use, e.g., `cm.get_cmap('viridis', n)` (explanations [here](https://matplotlib.org/tutorials/colors/colormap-manipulation.html) and [here](https://jakevdp.github.io/PythonDataScienceHandbook/04.07-customizing-colorbars.html)).
-    - To set the colormap for the current image, use `cmap=<cmap name>`, where `<cmap name>` is a colormap name. There are [lots to choose from](https://matplotlib.org/examples/color/colormaps_reference.html).
+    - To set the colormap for the current image, use `cmap=<cmap name>`, where `<cmap name>` is a colormap name. There are [lots to choose from](https://matplotlib.org/stable/tutorials/colors/colormaps.html).
     - You will want to create a discrete color axis by assigning each value in the array to a color. This is illustrated in [PDSH](https://jakevdp.github.io/PythonDataScienceHandbook/04.07-customizing-colorbars.html#Discrete-Color-Bars).
 1. What do you note about the resulting image? What does or doesn't make sense biologically?
 </div>
