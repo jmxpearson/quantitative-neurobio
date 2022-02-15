@@ -97,4 +97,4 @@ to avoid some numerical instabilities.
 2. What do you find? Is there an effect of sex? Do the variance parameters for the random effects have the right sizes based on your plot of all subjects earlier? 
 </div>
 
-## [Solutions]({{site.baseurl}}/solutions/week-2-2.html)
+[Solutions]({{site.baseurl}}/solutions/week-2-2.html)
