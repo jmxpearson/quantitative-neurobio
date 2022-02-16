@@ -16,4 +16,4 @@ Much of what we will learn can be summarized in the classic quote by computer sc
 
 So **before our second class**:
 
-- Learn about [using parallelism](https://ipyparallel.readthedocs.io/en/latest/direct.html). _Don't worry!_ We will cover this more in class.
+- Learn about [using parallelism](https://ipyparallel.readthedocs.io/en/latest/tutorial/direct.html). _Don't worry!_ We will cover this more in class.
