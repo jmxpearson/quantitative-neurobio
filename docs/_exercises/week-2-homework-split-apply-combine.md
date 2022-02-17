@@ -68,7 +68,8 @@ Our measure of interest will be the value of \\(dv\\) at which the animal is ind
 <div class="question" markdown="1">
 1. Derive an expression for the image value as a function of \\(\beta\\).
 
-2. Using `StatsModels`'s [`GLM`](https://www.statsmodels.org/stable/glm.html) class, [fit the logistic regression](https://www.statsmodels.org/stable/examples/notebooks/generated/glm.html). (Note: The inputs for the `Binomial` family regressions, including the logistic, assume *two columns* for the dependent variables, the number of successes and the number of failures.)
+2. Using `StatsModels`'s [`GLM`](https://www.statsmodels.org/stable/glm.html) class, [fit the logistic regression](https://www.statsmodels.org/stable/examples/notebooks/generated/glm.html). (Note: The inputs for the `Binomial` family regressions, including the logistic, assume *two columns* for the dependent variables, the number of successes and the number of failures.) 
+3. **Very important:** Statsmodels *does not* add a constant to your regression by default! Be sure to pay attention to `sm.add_constant()` in the link above!
 </div>
 
 ### Checking the fit
