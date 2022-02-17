@@ -29,7 +29,7 @@ The variables in the data file are:
 Each trial (and thus the dataset) *began* with the stimulus off and then switched it on.
 
 <div class="question" markdown="1">
-1. Load the data. You will likely want to use the option `struct_as_record=False` in [`scipy.io.loadmat`](https://docs.scipy.org/doc/scipy-0.19.0/reference/generated/scipy.io.loadmat.html), which will make the top-level data structure a dictionary of arrays (instead of the default, which is an array of NumPy record arrays).
+1. Load the data. 
 1. Based on principles of memory layout we've discussed, which dimension of the array *should* be time, if we're mostly interested in performing analysis on the individual images?
 1. Plot sections of the data (as images) to determine which dimension of the `data` array *is* time.
 </div>
