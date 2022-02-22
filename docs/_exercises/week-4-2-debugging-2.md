@@ -7,7 +7,7 @@ part: 2
 author: John Pearson
 ---
 # Debugging Practicum
-Once again, we'll be spending time debugging example code. In this case, we're performing a statistical power analysis by simulating data from idealized experiments. You are given [two functions]({{site.url}}/exercises/week4-2-broken.html):
+Once again, we'll be spending time debugging example code. In this case, we're performing a statistical power analysis by simulating data from idealized experiments. You are given [two functions](https://colab.research.google.com/drive/1Wk3ZDuYOqJ-ooGnTwX-JoWdDpjsi276B?usp=sharing):
 
 1. `run_expt`: generates synthetic data for the idealized experiment and performs a statistical hypothesis test.
 4. `calc_power`: calculates the power of the statistical procedure defined by a function passed to it.
