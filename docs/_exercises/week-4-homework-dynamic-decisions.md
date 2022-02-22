@@ -25,7 +25,7 @@ An important consequence of this formulation is that the distribution of \\(\fra
 
 1. Plot the distribution of decision times. Plot the distribution of inverse decision times. What pattern do you see? Is this what you expect?
 
-1. Make a [quantile-quantile plot](https://en.wikipedia.org/wiki/Q%E2%80%93Q_plot) of inverse decision time against a normal distribution (cf. [qqplot](https://www.statsmodels.org/dev/generated/statsmodels.graphics.gofplots.qqplot.html)). What pattern emerges? (NB: there is a related plot, the [reciprobit plot](http://www.neural-code.com/index.php/tutorials/action/reaction-time/83-reciprobit-distribution) which is more often made. The idea is the same, but the scales are perhaps more intuitive.)
+1. Make a [quantile-quantile plot](https://en.wikipedia.org/wiki/Q%E2%80%93Q_plot) of inverse decision time against a normal distribution (cf. [qqplot](https://www.statsmodels.org/dev/generated/statsmodels.graphics.gofplots.qqplot.html)). What pattern emerges? (NB: there is a related plot, the [reciprobit plot](http://usd-apps.usd.edu/coglab/schieber/docs/ReddiCarpenter2000.pdf) which is more often made. The idea is the same, but the scales are perhaps more intuitive.)
 </div>
 
 ## Drift-diffusion_model
