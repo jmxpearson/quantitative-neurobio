@@ -12,14 +12,14 @@ To begin this week, we'll focus on fitting two basic models: multinomial choice 
 ## Multinomial choice
 Multinomial choice data are simply data drawn from a [multinomial distribution](https://en.wikipedia.org/wiki/Multinomial_distribution). That is, they're count data from a process where the outcome is discrete and selected from a finite set. The simplest multinomial is a binomial, where the events are heads and tails and the counts are the numbers of heads and tails, but the principle generalizes to, e.g., numbers of selections of each answer on a multiple-choice problem.
 
-A multinomial distribution with \\(K\\) categories is characterized by a probability vector \\(p\\) with one entry for each possible outcome \\(i = 1\ldots K\\). Naturally, this probability must be normalized, \\(\sum_{i=1}^K p_i = 1\\). For any single observation, the outcome is governed by a [categorical distribution](https://en.wikipedia.org/wiki/Categorical_distribution) (the categorical distribution for binary outcomes is called the [Bernoulli distribution](https://en.wikipedia.org/wiki/Bernoulli_distribution)), where the probability of observing outcome \\(i\\) is \\(p_i\\). When we observe multiple outcomes, the probability of seeing \\(n_i\\) of each type out of a total of \\(\sum_i n_i = N\\) is given by the multinomial distribution:
+A multinomial distribution with \\(K\\) categories is characterized by a probability vector \\(p\\) with one entry for each possible outcome \\(i = 1\ldots K\\). Naturally, this probability must be normalized, \\(\sum_{i=1}^K p_i = 1\\). For any _single observation_, the outcome is governed by a [categorical distribution](https://en.wikipedia.org/wiki/Categorical_distribution) (the categorical distribution for binary outcomes is called the [Bernoulli distribution](https://en.wikipedia.org/wiki/Bernoulli_distribution)), where the probability of observing outcome \\(i\\) is \\(p_i\\). When we observe multiple outcomes, the probability of seeing \\(n_i\\) of each type out of a total of \\(\sum_i n_i = N\\) is given by the multinomial distribution:
 \\[
 p(\lbrace n_i\rbrace) = \frac{N!}{n_1!n_2!\cdots n_K!} p_1^{n_1} p_2^{n_2} \cdots p_K^{n_K}
 \\]
 Our goal will be to fit this model to data.
 
 <div class="question" markdown="1">
-1. Using NumPy's [`random.multinomial`](https://docs.scipy.org/doc/numpy-1.15.1/reference/generated/numpy.random.multinomial.html) function, generate a vector of counts from the multinomial distribution with probabilities `p = [0.1, 0.5, 0.2, 0.2]`.
+1. Using NumPy's [`random.multinomial`](https://numpy.org/doc/stable/reference/random/generated/numpy.random.multinomial.html) function, generate a vector of counts from the multinomial distribution with probabilities `p = [0.1, 0.5, 0.2, 0.2]`.
 
 1. One way of fitting the model above to these data is by selecting the parameter vector \\(p\\) that maximizes the likelihood (the probability of the data given the parameters) given above. In fact, it is usually simpler to maximize the log of the likelihood, since sums are often easier to compute with than products. Show that the solution
    \\[p = \left(\frac{n_1}{N}, \frac{n_2}{N}, \ldots, \frac{n_K}{N}\right)\\]
