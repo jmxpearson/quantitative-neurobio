@@ -20,4 +20,4 @@ Your goal in class, using whatever means you have at your disposal, is to find a
 Oh, and to save your sanity, the final output should look like this:
 <img src="{{ site.dataurl }}/week4/desired_output.svg"/>
 
-## [Solutions]({{site.baseurl}}/solutions/week4-1.html)
+ [Solutions]({{site.baseurl}}/solutions/week4-1.html)
