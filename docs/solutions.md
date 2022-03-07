@@ -35,5 +35,5 @@ permalink: solutions/
 <h2>Week 5</h2>
 <ol>
     <li><a href="{{ site.baseurl }}/solutions/week-5-1.html">Fitting basic models</a></li>
-     <!--<li><a href="{{ site.baseurl }}/solutions/week-5-2.html">Fitting simulated models</a></li> -->
+     <li><a href="{{ site.baseurl }}/solutions/week-5-2.html">Fitting simulated models</a></li>
 </ol>
