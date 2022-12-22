@@ -26,14 +26,14 @@ permalink: solutions/
 
 <h2>Week 4</h2>
 <ol>
-  <li><a href="{{ site.baseurl }}/solutions/week-4-1.html">Debugging I</a></li>
-    <li><a href="{{ site.baseurl }}/solutions/week-4-2.html">Debugging II</a></li>
+  <!-- <li><a href="{{ site.baseurl }}/solutions/week-4-1.html">Debugging I</a></li> -->
+    <!-- <li><a href="{{ site.baseurl }}/solutions/week-4-2.html">Debugging II</a></li> -->
     <!-- <li><a href="{{ site.baseurl }}/solutions/week-4-hw.html">Homework: dynamic decisions</a></li> -->
 </ol>
 
 
 <h2>Week 5</h2>
 <ol>
-    <li><a href="{{ site.baseurl }}/solutions/week-5-1.html">Fitting basic models</a></li>
-     <li><a href="{{ site.baseurl }}/solutions/week-5-2.html">Fitting simulated models</a></li>
+    <!-- <li><a href="{{ site.baseurl }}/solutions/week-5-1.html">Fitting basic models</a></li> -->
+     <!-- <li><a href="{{ site.baseurl }}/solutions/week-5-2.html">Fitting simulated models</a></li> -->
 </ol>
