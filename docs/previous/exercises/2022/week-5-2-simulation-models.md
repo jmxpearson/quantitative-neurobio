@@ -55,4 +55,4 @@ Our goal will be to use the observed choices and outcomes to find the most likel
 1. Optimize your function to find the maximum likelihood values of \\(\alpha\\) and \\(\beta\\). Since we need \\(\alpha \in [0, 1]\\) and \\(\beta \ge 0\\), you'll need to give the optimizer constraints (using the `bounds=` [keyword argument to `minimize`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.minimize.html).) If a particular parameter is only bounded on one side (e.g., below) or unbounded, you can use `(0, None)` or `(None, None)`, respectively.
 </div>
 
-<!-- ## [Solutions]({{site.baseurl}}/solutions/week5-2.html) -->
+[Solutions]({{site.baseurl}}/solutions/week5-2.html)
