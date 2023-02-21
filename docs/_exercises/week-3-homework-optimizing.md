@@ -23,7 +23,7 @@ In class, we remarked that much better methods were available for detecting whet
 
 1. Check to see whether a one-way [ANOVA](https://www.statsmodels.org/stable/anova.html) shows a main effect of stimulus for a given pixel.
 1. If it does not, the pixel is untuned. If it does, find the preferred (i.e., max mean activation) stimulus.
-1. Construct the tuning index \\(R = 1 - \frac{r_{orth}}{r_{pref}}\\) for the pixel. Here, \\(r_{pref}\\) is the mean activation for the preferred stimulus, while \\(r_{orth}\\) is the activation in the orthogonal direction (180&deg; for direction tuning). If \\(R\\) is greater than some minimum value (0.33 is generally accepted), the cell is tuned.
+1. Construct the tuning index \\(R = 1 - \frac{r_{orth}}{r_{pref}}\\) for the pixel. Here, \\(r_{pref}\\) is the mean activation for the preferred stimulus, while \\(r_{orth}\\) is the activation in the opposite direction (180&deg; for direction tuning). If \\(R\\) is greater than some minimum value (0.33 is generally accepted), the cell is tuned.
 
 <div class="question" markdown="1">
 1. Implement a new function that determines whether a pixel is tuned and if so, returns its preferred direction.
