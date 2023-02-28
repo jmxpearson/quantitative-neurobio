@@ -6,7 +6,7 @@ post_title: "Week 5: Fitting models"
 author: John Pearson
 category: blog
 ---
-In our last week on programming, we'll pivot toward the rest of the semester's material by talking about fitting computational models. Perhaps surprisingly, the actual mechanics behind fitting models to data is rarely discussed, and so we'll focus a little on the theory of fitting and the rest of our time on the actual mechanics of writing code that does this.
+In our last week on programming, we'll pivot toward the rest of the semester's material by talking about fitting computational models. Perhaps surprisingly, the actual mechanics behind model fitting are rarely discussed, and so we'll focus a little on the theory of fitting and the rest of our time on the actual mechanics of writing code that does this.
 
 So **before our first class**:
 
