@@ -60,4 +60,4 @@ In cases where the bottleneck in our code is one of NumPy's own functions, and w
 2. How big a speedup did you get? (Make sure not to time the setup steps.) We would naively expect the computation time to be, e.g., 4x smaller with four workers. Why might your answer differ from this?
 </div>
 
-## [Solutions]({{site.baseurl}}/solutions/week-3-hw.html)
+<!-- ## [Solutions]({{site.baseurl}}/solutions/week-3-hw.html) -->
