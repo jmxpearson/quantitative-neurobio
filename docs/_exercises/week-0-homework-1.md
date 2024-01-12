@@ -17,7 +17,7 @@ author: John Pearson
 2. Make a dictionary that contains the names of at least five species. The key should be the genus (not necessarily unique) and the value should be the species name.
 
 3. Create a tuple whose first entry is a list, second entry is a dictionary, and third entry is a string. Create a list whose first entry is the first item in each of
-these collections, second entry is the second item in each collection, etc., until one of the collections runs out of entries. (Hint: `zip`.)
+these collections, second entry is the second item in each collection, etc., until one of the collections runs out of entries. (Hint: `zip`. You might also need to learn about "tuple unpacking.")
 
 </div>
 
