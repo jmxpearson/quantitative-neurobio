@@ -48,6 +48,6 @@ to get an object that cannot be converted to a string (h/t [this StackOverflow a
 
 4. Let's say that we need to manipulate the dimensions of this array. One way to do this is to `flatten` the matrix. In what order are the entries read out? What if we wanted to swap dimensions so that the last index became the first index? (Hint: what is it called when we swap the rows and columns of a matrix? Does NumPy have a function for this? What does it do to higher-order arrays?)
 
-5. Write a function that finds the index of a NumPy array closest to a given number. The first input should be the array. There are many ways to do this.
+5. Write a function that finds the value in a NumPy array closest to a given number. The first input should be the array. There are many ways to do this.
 
 </div>
