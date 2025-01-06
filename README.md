@@ -5,14 +5,14 @@ Notes, assignments, and code for Quantitative Neurobiology (Spring 2024).
 [jmxpearson.com/quantitative-neurobio](http://jmxpearson.com/quantitative-neurobio)
 
 # Layout of the repo:
-[GitHub pages](https://pages.github.com) repositories can look complicated because they use [Jekyll](https://jekyllrb.com) which does a lot of stuff for you automagically. As a result, most of editing the site just comes down to knowing where things are and what to edit.
+[GitHub pages](https://pages.github.com) repositories can look complicated because they use [Jekyll](https://jekyllrb.com), which does a lot of stuff for you automagically. As a result, most of editing the site just comes down to knowing where things are and what to edit.
 
 So here's the breakdown:
 - `week1`, `week2`, etc.: These are folders containing the in-class and homework solutions for each week. Those are Jupyter notebooks (`.ipynb`), which you'll have to convert to `.html` for posting. More on that below.
 
 - `docs`: This is where all the documents used to make the website are located. Anything outside this folder is invisible to Jekyll.
     - `_config.yml`: Configuration information for the site. URLs for videos, data, etc. This is in [YAML](https://yaml.org), which is what Jekyll uses.
-    - `_exercises`: Every markdown (`.md`) file in this folder is automatically added to the `exercises` page for the site. (The Jekyll code that does this is in `exercises.md`.) The important info is in yaml at the top: it tells Jekyll what week and session to file each markdown file under.
+    - `_exercises`: Every markdown (`.md`) file in this folder is automatically added to the `exercises` page for the site. (The Jekyll code that does this is in `exercises.md`.) The important info is in YAML at the top: it tells Jekyll how to organize each markdown file by week and session. 
     - `_includes`: HTML for the header, footer, and sidebar.
     - `_layouts`: Page configuration information.
     - `_posts`: This is where blog posts go, each one in its own markdown file. Posts from previous years are in `previous/posts/<year>`. 
@@ -26,7 +26,7 @@ So here's the breakdown:
 
 # Information for TAs
 ## How to make a blog post:
-1. If you want to post a revised version of an old post, find it in `previous/posts/<year>`, save it under a new name in `_posts` (with the correct date), and change any needed information in the yaml header. To emphasize: the post _must_ be named by date so that it shows up in the correct order.
+1. If you want to post a revised version of an old post, find it in `previous/posts/<year>`, save it under a new name in `_posts` (with the correct date), and change any needed information in the YAML header. Again: the post _must_ be named by date so that it shows up in the correct order.
 2. Add the file, commit, and push. GitHub Pages will handle the rest.
 
 ## How to post solutions
