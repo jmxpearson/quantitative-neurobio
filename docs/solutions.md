@@ -5,7 +5,7 @@ permalink: solutions/
 ---
 <h2>Week 0</h2>
 <ol>
-    <li><a href="{{ site.baseurl }}/solutions/week-0-1.html">Data structures, control flow, logic</a></li>
+    <!-- <li><a href="{{ site.baseurl }}/solutions/week-0-1.html">Data structures, control flow, logic</a></li> -->
     <!-- <li><a href="{{ site.baseurl }}/solutions/week-0-2.html">Functions and NumPy</a></li> -->
     <!-- <li><a href="{{ site.baseurl }}/solutions/week-0-3.html">DataFrames and Plotting</a></li> -->
 </ol>
