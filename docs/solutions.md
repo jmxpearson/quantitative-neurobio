@@ -12,7 +12,7 @@ permalink: solutions/
 
 <h2>Week 1</h2>
 <ol>
-    <!-- <li><a href="{{ site.baseurl }}/solutions/week-1.html">Homework: refactoring</a></li> -->
+    <li><a href="{{ site.baseurl }}/solutions/week-1.html">Homework: refactoring</a></li>
 </ol>
  
 <h2>Week 2</h2>
