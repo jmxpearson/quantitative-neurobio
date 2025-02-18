@@ -1,6 +1,6 @@
 # Quantitative Neurobiology
 
-Notes, assignments, and code for Quantitative Neurobiology (Spring 2024).
+Notes, assignments, and code for Quantitative Neurobiology (Spring 2025).
 
 [jmxpearson.com/quantitative-neurobio](http://jmxpearson.com/quantitative-neurobio)
 
