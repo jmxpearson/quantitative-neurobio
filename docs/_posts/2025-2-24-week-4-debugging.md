@@ -32,7 +32,7 @@ So **before our first class**:
 - Pay special attention to the associated [keyboard commands](https://web.stanford.edu/class/physics91si/2013/handouts/Pdb_Commands.pdf) and [this helpful video](https://www.youtube.com/watch?time_continue=286&v=bZZTeKPRSLQ).
 
 and **before our second class**:
-
-Read [this](https://blogs.mathworks.com/loren/2007/12/07/useful-debugging-commands-and-tips/) and  [this](https://www.cs.uky.edu/~keen/115/reading/debugging.html) for debugging strategies and tips.
+- Read all the [course material](https://jmxpearson.com/neural-data-analysis-book/debugging/intro.html) on debugging.
+- Read [this](https://blogs.mathworks.com/loren/2007/12/07/useful-debugging-commands-and-tips/) and  [this](https://www.cs.uky.edu/~keen/115/reading/debugging.html) for debugging strategies and tips.
 
 **Finally,** for those of you debugging from a code editor [VS Code](https://code.visualstudio.com) has excellent support for [debugging Python](https://code.visualstudio.com/docs/python/debugging) as well as [Jupyter notebooks](https://code.visualstudio.com/docs/datascience/jupyter-notebooks). (Note: there is _a lot_ of information in that debugging link. I suggest skimming first to get a sense of what's useful and focus on breakpoints and execution instead of fine-tuning configuration.)
