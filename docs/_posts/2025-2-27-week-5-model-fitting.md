@@ -9,7 +9,7 @@ category: blog
 In our last week on programming, we'll pivot toward the rest of the semester's material by talking about fitting computational models. Perhaps surprisingly, the actual mechanics behind model fitting are rarely discussed, and so we'll focus a little on the theory of fitting and the rest of our time on the actual mechanics of writing code that does this.
 
 So **before our first class**:
-
+- Read all the [course material](https://jmxpearson.com/neural-data-analysis-book/models/intro.html) on modeling neural data.
 - Read about SciPy's [`minimize`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.minimize.html) function.
 - Watch a video on the math behind linear regression:
     <video width="100%" align="center" controls src="{{ site.videourl }}/linear_regression.mp4" type="video/mp4">
