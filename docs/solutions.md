@@ -17,7 +17,7 @@ permalink: solutions/
  
 <h2>Week 2</h2>
 <ol>
-    <!-- <li><a href="{{ site.baseurl }}/solutions/week-2.html">Homework: split-apply-combine</a></li> -->
+    <li><a href="{{ site.baseurl }}/solutions/week-2.html">Homework: split-apply-combine</a></li>
 </ol>
 
 <h2>Week 3</h2>
