@@ -27,7 +27,7 @@ permalink: solutions/
 
 <h2>Week 4</h2>
 <ol>
-    <!-- <li><a href="{{ site.baseurl }}/solutions/week-4.html">Homework: dynamic decisions</a></li> -->
+    <li><a href="{{ site.baseurl }}/solutions/week-4.html">Homework: dynamic decisions</a></li>
 </ol>
 
 
