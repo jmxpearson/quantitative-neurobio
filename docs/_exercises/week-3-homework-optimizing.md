@@ -14,7 +14,7 @@ This homework focuses on extending and speeding up our code for detecting tuned 
 In class, we used a statistical approach that simply averaged all baseline frames and all frames for each moving grating stimulus together. We also discussed some of the potential drawbacks of this method. For this homework, we'll use a different approach: calculating an activation minus baseline difference image for each trial. This will allow us to compute a low-variance effect for each trial while calculating a more honest variance measure across trials.
 
 <div class="question" markdown="1">
-1. Load the calcium imaging data from this week.
+1. Load the calcium imaging data from this week (instructions [here](https://jmxpearson.com/neural-data-analysis-book/images/exploring_image_data.html#loading-the-data)).
 1. Create a variable that contains a difference image for each trial in the data set. The difference image is the image formed by subtracting the image formed by taking the mean across baseline frames from the image formed by taking the mean across stimulus frames for the single trial.
 </div>
 
